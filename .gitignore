@@ -1,0 +1,25 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js dependencies
+node_modules/
+dist/
+build/
+
+# Local configuration files / Secrets
+.env
+.env.local
+.env.*.local
+*.log
+
+# Editor configurations
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,12 @@
+fastapi==0.111.0
+uvicorn==0.29.0
+python-dotenv==1.0.1
+supabase==2.4.6
+openai-whisper==20231117
+edge-tts==6.1.9
+sentence-transformers==2.7.0
+groq==0.9.0
+pypdf2==3.0.1
+httpx==0.27.0
+python-multipart==0.0.9
+numpy==1.26.4
